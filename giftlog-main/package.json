@@ -1,0 +1,24 @@
+{
+  "name": "giftlog",
+  "version": "1.0.0",
+  "description": "A smart gifting and creator monetization platform",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "install:all": "npm install && cd client && npm install && cd ../server && npm install",
+    "dev:client": "cd client && npm start",
+    "dev:server": "cd server && npm run dev",
+    "build:client": "cd client && npm run build",
+    "deploy": "firebase deploy"
+  },
+  "keywords": [
+    "gifting",
+    "creator-monetization",
+    "ecommerce"
+  ],
+  "author": "",
+  "license": "MIT"
+}
