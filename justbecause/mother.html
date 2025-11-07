@@ -1,0 +1,317 @@
+\<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Gifts for Mother — PresentZee</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root{
+            --bg1: #fff7fb;
+            --bg2: #fdeff5;
+            --accent: #d64b7a;
+            --accent-2: #7c3aed;
+            --muted: #6b7280;
+            --card-bg: #ffffff;
+            --glass: rgba(255,255,255,0.6);
+            --shadow: 0 8px 28px rgba(22,23,28,0.08);
+            --radius: 16px;
+            --max-width: 1100px;
+        }
+        *{box-sizing:border-box}
+        html,body{height:100%}
+        body{
+            margin:0;
+            font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+            background: radial-gradient(1200px 600px at 10% 10%, rgba(255,215,233,0.35), transparent 8%), linear-gradient(180deg, var(--bg1), var(--bg2));
+            color:#0f1724;
+            -webkit-font-smoothing:antialiased;
+            -moz-osx-osx-font-smoothing:grayscale;
+            padding:28px 18px;
+            display:flex;
+            justify-content:center;
+        }
+        .wrap{
+            width:100%;
+            max-width:var(--max-width);
+            margin:0 auto;
+        }
+        .top-row{
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap:12px;
+            margin-bottom:20px;
+            flex-wrap:wrap;
+        }
+        .hero {
+            display:flex;
+            gap:16px;
+            align-items:center;
+        }
+        .logo{
+            width:64px;
+            height:64px;
+            border-radius:14px;
+            background: linear-gradient(135deg, var(--accent), var(--accent-2));
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            color:white;
+            font-weight:700;
+            font-size:20px;
+            box-shadow:0 8px 20px rgba(124,58,237,0.12);
+        }
+        h1{
+            margin:0;
+            font-size:26px;
+            letter-spacing:0.2px;
+            color: #2b0b2b;
+        }
+        .subtitle{
+            color:var(--muted);
+            font-size:14px;
+            margin-top:4px;
+        }
+        .back-link{
+            color:var(--accent-2);
+            text-decoration:none;
+            font-weight:600;
+            background:transparent;
+            padding:8px 12px;
+            border-radius:10px;
+            transition:all .18s ease;
+            border:1px solid rgba(124,58,237,0.06);
+        }
+        .back-link:hover{
+            transform:translateY(-2px);
+            box-shadow:0 6px 16px rgba(124,58,237,0.08);
+        }
+        .intro {
+            text-align:center;
+            margin:14px 0 24px;
+            color:var(--muted);
+        }
+        /* Grid layout */
+        #giftContainer{
+            display:grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap:22px;
+        }
+        @media (max-width:1000px){
+            #giftContainer{grid-template-columns: repeat(2, 1fr)}
+        }
+        @media (max-width:640px){
+            #giftContainer{grid-template-columns: 1fr}
+        }
+        .gift-card{
+            position:relative;
+            background: linear-gradient(180deg, rgba(255,255,255,0.9), var(--card-bg));
+            border-radius:var(--radius);
+            overflow:hidden;
+            box-shadow:var(--shadow);
+            transition:transform .22s cubic-bezier(.2,.9,.3,1), box-shadow .22s;
+            display:flex;
+            flex-direction:column;
+            min-height:360px;
+            border:1px solid rgba(22,23,28,0.04);
+        }
+        .gift-card:hover{
+            transform:translateY(-8px);
+            box-shadow: 0 22px 46px rgba(16,18,24,0.12);
+        }
+        .media {
+            width:100%;
+            aspect-ratio: 4/3;
+            background:linear-gradient(180deg, rgba(246,229,241,0.6), rgba(255,255,255,0.6));
+            display:block;
+            object-fit:cover;
+        }
+        .gift-body{
+            padding:16px;
+            display:flex;
+            flex-direction:column;
+            gap:10px;
+            flex:1;
+        }
+        .gift-title{
+            margin:0;
+            font-size:18px;
+            color:#1f1224;
+            line-height:1.2;
+            font-weight:600;
+        }
+        .gift-desc{
+            margin:0;
+            color:var(--muted);
+            font-size:13px;
+            flex:1;
+        }
+        .meta-row{
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap:8px;
+            margin-top:8px;
+        }
+        .price-badge{
+            background:linear-gradient(90deg,#ff8faa,#d64b7a);
+            color:white;
+            font-weight:700;
+            padding:8px 12px;
+            border-radius:999px;
+            font-size:14px;
+            box-shadow:0 6px 18px rgba(214,75,122,0.12);
+        }
+        .btn {
+            display:inline-flex;
+            align-items:center;
+            gap:8px;
+            text-decoration:none;
+            background:linear-gradient(90deg,#7c3aed,#5b21b6);
+            color:white;
+            padding:10px 14px;
+            border-radius:10px;
+            font-weight:600;
+            border:0;
+            cursor:pointer;
+            transition:transform .15s, box-shadow .15s;
+        }
+        .btn:hover{
+            transform:translateY(-3px);
+            box-shadow:0 12px 30px rgba(92,33,182,0.14);
+        }
+        /* Tag top-left */
+        .tag {
+            position:absolute;
+            left:12px;
+            top:12px;
+            background: rgba(255,255,255,0.9);
+            border-radius:999px;
+            padding:8px 10px;
+            font-size:13px;
+            color:var(--accent-2);
+            font-weight:700;
+            border:1px solid rgba(124,58,237,0.06);
+            backdrop-filter: blur(6px);
+        }
+        /* Favorite heart top-right */
+        .fav {
+            position:absolute;
+            right:12px;
+            top:12px;
+            width:40px;height:40px;border-radius:10px;
+            display:grid;place-items:center;
+            background:linear-gradient(180deg, rgba(255,255,255,0.85), rgba(255,255,255,0.75));
+            border:1px solid rgba(22,23,28,0.04);
+            cursor:pointer;
+            transition:transform .12s;
+            type: button; /* Added type="button" for best practice */
+        }
+        .fav:hover{
+            transform:scale(1.06);
+        }
+        .small {
+            font-size:12px;
+            color:var(--muted);
+        }
+        /* Empty state */
+        .empty {
+            text-align:center;
+            padding:40px;
+            color:var(--muted);
+            background:linear-gradient(180deg, rgba(255,255,255,0.6), transparent);
+            border-radius:12px;
+            grid-column: 1 / -1; /* Added grid-column span for better display in grid */
+        }
+        /* Accessibility: focus states */
+        a:focus, button:focus {
+            outline: 3px solid rgba(124,58,237,0.16);
+            outline-offset:3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <header class="top-row">
+            <div class="hero">
+                <div class="logo">PZ</div>
+                <div>
+                    <h1>PresentZee</h1>
+                    <p class="subtitle">Curated gift suggestions — specially for Mom</p>
+                </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;">
+                <a href="index.html" class="back-link" aria-label="Back to all occasions">← Back to All Occasions</a>
+            </div>
+        </header>
+
+        <p class="intro">Thoughtful ideas for Mother's Day, birthdays, or "just because". Handpicked, meaningful gifts from small creators.</p>
+
+        <main id="giftContainer" aria-live="polite"></main>
+    </div>
+
+    <script>
+        const giftContainer = document.getElementById('giftContainer');
+
+        function setContainerContent(htmlContent) {
+            giftContainer.innerHTML = htmlContent;
+        }
+
+        fetch('gifts.json')
+            .then(response => {
+                if (!response.ok) {
+                    // Check for HTTP errors (like 404 Not Found)
+                    throw new Error(`HTTP error! Status: ${response.status}`);
+                }
+                return response.json();
+            })
+            .then(allGifts => {
+                // Filter gifts that include "mother" in their categories array
+                const motherGifts = allGifts.filter(gift => gift.categories && gift.categories.includes("mother"));
+
+                if (motherGifts.length === 0) {
+                    setContainerContent('<div class="empty">No items found for *Mother*. Try again later or browse another category.</div>');
+                    return;
+                }
+
+                motherGifts.forEach(gift => {
+                    // Defensive code for missing properties
+                    const giftName = gift.name || 'Untitled Gift';
+                    const giftDesc = gift.description || 'Handcrafted & meaningful — a beautiful choice for your mother.';
+                    const giftArtist = gift.artist || 'Small Creator';
+                    const giftPrice = gift.price || 'Price Varies';
+                    const giftUrl = gift.url || '#';
+                    const giftImage = gift.image || 'https://placehold.co/600x450/efe0e8/9b6b7a?text=Image+Unavailable';
+                    
+                    const card = document.createElement('article');
+                    card.className = 'gift-card';
+                    card.innerHTML = `
+                        <div class="tag">For Mom</div>
+                        <button class="fav" aria-label="Add ${giftName} to favorites" title="Add to favorites" type="button">❤</button>
+                        <img class="media" src="${giftImage}" alt="${giftName}" onerror="this.src='https://placehold.co/600x450/efe0e8/9b6b7a?text=Image+Unavailable'">
+                        <div class="gift-body">
+                            <h3 class="gift-title">${giftName}</h3>
+                            <p class="gift-desc">${giftDesc}</p>
+                            <div class="meta-row">
+                                <div>
+                                    <p class="small">By ${giftArtist}</p>
+                                </div>
+                                <div style="display:flex;align-items:center;gap:10px;">
+                                    <div class="price-badge">${giftPrice}</div>
+                                    <a class="btn" href="${giftUrl}" target="_blank" rel="noopener noreferrer">View Gift →</a>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                    giftContainer.appendChild(card);
+                });
+            })
+            .catch(error => {
+                console.error("Error loading gifts:", error);
+                // Display a user-friendly error message if fetch fails
+                setContainerContent("<div class='empty'>Sorry, we couldn't load the gifts. Please check if *gifts.json* exists and is accessible.</div>");
+            });
+    </script>
+</body>
+</html>

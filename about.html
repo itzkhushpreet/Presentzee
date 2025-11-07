@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About Us — GiftFlow</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f6f8fb; --card:#ffffff; --muted:#556179; --accent:#6d28d9; --glass:rgba(109,40,217,0.07);
+      --radius:12px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,Segoe UI,Roboto,Arial;
+      background:linear-gradient(180deg,#f8fafc 0%, #eef2ff 100%);
+      color:#0f1724;
+      padding:28px;
+      -webkit-font-smoothing:antialiased;
+    }
+    .wrap{max-width:1000px;margin:0 auto}
+    header{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+    .logo{
+      width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#4f46e5);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:20px;box-shadow:0 6px 18px rgba(77,59,149,0.12)
+    }
+    h1{margin:0;font-size:22px}
+    .tag{color:var(--muted);font-size:14px}
+
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:20px;align-items:start}
+    @media (max-width:900px){ .grid{grid-template-columns:1fr} }
+
+    .card{background:var(--card);border-radius:var(--radius);padding:18px;box-shadow:0 8px 30px rgba(12,15,30,0.06);border:1px solid rgba(15,23,42,0.03)}
+    .lead{color:var(--muted);margin-top:8px;margin-bottom:14px;line-height:1.5}
+
+    .section-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+    .section-title h2{margin:0;font-size:16px}
+    .pill{background:var(--glass);padding:6px 10px;border-radius:999px;font-size:13px;color:var(--accent);font-weight:600}
+
+    .features{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:14px}
+    @media (max-width:520px){ .features{grid-template-columns:1fr} }
+    .feat{padding:12px;border-radius:10px;background:linear-gradient(180deg,rgba(109,40,217,0.03),transparent);border:1px solid rgba(109,40,217,0.06)}
+    .feat h3{margin:0;font-size:14px}
+    .feat p{margin:8px 0 0 0;color:var(--muted);font-size:13px}
+
+    .team{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+    .person{display:flex;gap:12px;align-items:center;padding:10px;border-radius:10px;background:linear-gradient(180deg,#fff, #fbfdff);border:1px solid rgba(15,23,42,0.03)}
+    .avatar{width:56px;height:56px;border-radius:10px;background:#eef2ff;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent)}
+    .person .meta{font-size:14px}
+    .person .meta .role{color:var(--muted);font-size:13px;margin-top:4px}
+
+    .how{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+    @media (max-width:700px){ .how{grid-template-columns:1fr} }
+    .step{background:linear-gradient(180deg,#fff,#fbfbff);padding:12px;border-radius:10px;border:1px solid rgba(15,23,42,0.03);text-align:center}
+    .step strong{display:block;font-size:15px}
+
+    /* right column */
+    .contact .email-row{display:flex;gap:8px;align-items:center;margin-top:8px}
+    .email-box{flex:1;background:#f8f9ff;padding:10px;border-radius:10px;border:1px dashed rgba(15,23,42,0.05);font-weight:600;color:var(--accent);word-break:break-all}
+    .btn{background:var(--accent);color:white;padding:10px 12px;border-radius:10px;border:0;cursor:pointer;font-weight:600}
+    .contact p{color:var(--muted);margin-top:8px;font-size:14px}
+    .contact form{margin-top:12px;display:grid;gap:8px}
+    .contact input,.contact textarea{padding:10px;border-radius:8px;border:1px solid rgba(15,23,42,0.06);font-size:14px}
+    .contact textarea{min-height:100px;resize:vertical}
+    .muted{color:var(--muted);font-size:13px}
+    footer{margin-top:22px;text-align:center;color:var(--muted);font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">PZ</div>
+      <div>
+        <h1>About PresentZee</h1>
+        <div class="tag">Meaningful gifts • curated recommendations • support small artists</div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="card" aria-labelledby="mission">
+          <div class="section-title">
+            <h2 id="mission">Our mission</h2>
+            <div class="pill">Give better, faster</div>
+          </div>
+          <p class="lead">PresentZee helps people find thoughtful, meaningful gifts quickly. We match recipients to curated items using categories like age, gender, occasion, interests, and price range. Our focus is to make gifting simple while spotlighting small artists and makers.</p>
+
+          <div class="section-title" style="margin-top:6px">
+            <h2>What we do</h2>
+          </div>
+          <div class="features">
+            <div class="feat">
+              <h3>Personalized recommendations</h3>
+              <p>Smart filters and curated suggestions to save time and make each gift meaningful.</p>
+            </div>
+            <div class="feat">
+              <h3>Support creators</h3>
+              <p>We give a platform to small artists and makers so you can buy unique, handcrafted items.</p>
+            </div>
+            <div class="feat">
+              <h3>Secure checkout</h3>
+              <p>Easy, secure transactions and clear creator payouts.</p>
+            </div>
+            <div class="feat">
+              <h3>Discover & learn</h3>
+              <p>Stories about makers, care instructions, and gift ideas for every occasion.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="team" style="margin-top:16px">
+          <div class="section-title">
+            <h2 id="team">Team & Creators</h2>
+          </div>
+
+          <div class="team" role="list">
+            <div class="person" role="listitem">
+              <div class="avatar">AM</div>
+              <div class="meta">
+                <div style="font-weight:700">Khushpreet kaur</div>
+                <div class="role">Founder — product & community</div>
+              </div>
+            </div>
+
+            <div class="person" role="listitem">
+              <div class="avatar">RK</div>
+              <div class="meta">
+                <div style="font-weight:700">Amneet kaur</div>
+                <div class="role">Community & partnerships</div>
+              </div>
+            </div>
+
+            <div class="person" role="listitem">
+              <div class="avatar">LN</div>
+              <div class="meta">
+                <div style="font-weight:700">Sunaina kamboj</div>
+                <div class="role">Curations & artist relations</div>
+              </div>
+            </div>
+          </div>
+          
+            <div class="person" role="listitem">
+              <div class="avatar">LN</div>
+              <div class="meta">
+                <div style="font-weight:700">Manroop Kaur</div>
+                <div class="role">Curations & artist relations</div>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top:12px">
+            <div class="section-title"><h2>How it works</h2></div>
+            <div class="how" aria-hidden="false">
+              <div class="step">
+                <strong>1 — Tell us</strong>
+                <span class="muted">Choose age, occasion, interests</span>
+              </div>
+              <div class="step">
+                <strong>2 — Get matched</strong>
+                <span class="muted">Curated picks tailored to your recipient</span>
+              </div>
+              <div class="step">
+                <strong>3 — Support artists</strong>
+                <span class="muted">Buy directly and empower makers</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <aside class="card contact" aria-labelledby="contact">
+        <div class="section-title">
+          <h2 id="contact">Contact & Partnerships</h2>
+        </div>
+        <p class="muted">Questions, artist applications, press, or partnerships — reach out anytime.</p>
+
+        <div class="email-row" style="margin-top:8px">
+          <div class="email-box" id="email">presentzee1@gmail.com</div>
+          <button class="btn" id="copyBtn" title="Copy email">Copy</button>
+        </div>
+
+        <p style="margin-top:10px">Or send us a quick message:</p>
+
+        <form id="contactForm" onsubmit="return sendMail(event)">
+          <input type="text" id="name" placeholder="Your name" required />
+          <input type="email" id="emailInput" placeholder="Your email" required />
+          <input type="text" id="subject" placeholder="Subject" />
+          <textarea id="message" placeholder="Message" required></textarea>
+          <div style="display:flex;gap:8px">
+            <button type="submit" class="btn">Send Message</button>
+            <button type="button" class="btn" id="openMail" style="background:#0f1724">Email App</button>
+          </div>
+          <div id="formNote" class="muted" style="margin-top:8px"></div>
+        </form>
+
+        <div style="margin-top:12px">
+          <div class="muted">Follow us</div>
+          <div style="display:flex;gap:8px;margin-top:8px">
+            <a href="#" class="pill" style="text-decoration:none">Instagram</a>
+            <a href="#" class="pill" style="text-decoration:none">Facebook</a>
+            <a href="#" class="pill" style="text-decoration:none">Twitter</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <footer>© PresentZee — Helping you give better, supporting small creators. Contact: presentzee1@gmail.com</footer>
+  </div>
+
+  <script>
+    // Copy email
+    document.getElementById('copyBtn').addEventListener('click', async () => {
+      const text = document.getElementById('email').textContent.trim();
+      try {
+        await navigator.clipboard.writeText(text);
+        showTempNote('Email copied to clipboard');
+      } catch (e) {
+        // fallback
+        const inp = document.createElement('input');
+        document.body.appendChild(inp);
+        inp.value = text;
+        inp.select();
+        document.execCommand('copy');
+        document.body.removeChild(inp);
+        showTempNote('Email copied to clipboard');
+      }
+    });
+
+    // Open default mail client with prefilled email
+    document.getElementById('openMail').addEventListener('click', () => {
+      const to = encodeURIComponent(document.getElementById('email').textContent.trim());
+      const subject = encodeURIComponent('Hello from GiftFlow website');
+      location.href = mailto:${to}?subject=${subject};
+    });
+
+    // Simulate sending via mailto from form (no backend)
+    function sendMail(e){
+      e.preventDefault();
+      const to = document.getElementById('email').textContent.trim();
+      const name = encodeURIComponent(document.getElementById('name').value.trim());
+      const from = encodeURIComponent(document.getElementById('emailInput').value.trim());
+      const subject = encodeURIComponent(document.getElementById('subject').value.trim() || 'Message from website');
+      const body = encodeURIComponent("From: " + name + " (" + from + ")\n\n" + document.getElementById('message').value.trim());
+      const mailto = mailto:${to}?subject=${subject}&body=${body};
+      window.location.href = mailto;
+      showTempNote('Opening your email app to send the message…');
+      return false;
+    }
+
+    function showTempNote(text){
+      const note = document.getElementById('formNote') || document.createElement('div');
+      note.textContent = text;
+      note.className = 'muted';
+      note.style.opacity = '1';
+      if(!document.getElementById('formNote')) {
+        note.id = 'formNote';
+        document.querySelector('form').appendChild(note);
+      }
+      setTimeout(()=>{ note.style.opacity = '0'; }, 2500);
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,696 @@
+/* --- Global Reset & Typography --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background: #1a0a1e; /* Dark Purple/Black Background */
+    color: #fff;
+    /* Removed overflow-x: hidden to prevent clipping */
+}
+
+/* --- Header & Navigation --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    position: sticky; /* Keep header visible */
+    top: 0;
+    z-index: 1000; /* Increased Z-index for header */
+    background: rgba(26, 10, 30, 0.95); 
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(255, 107, 157, 0.1);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    letter-spacing: -1px;
+}
+
+.logo-text {
+    background: linear-gradient(135deg, #ff6b9d, #ffd700); /* Pink-Gold Gradient */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Dynamic Logo Icon */
+.logo-icon {
+    width: 32px;
+    height: 32px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-icon::before {
+    content: '';
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    background: #ffd700; 
+    border-radius: 50%;
+    box-shadow: 0 0 10px #ffd700;
+    animation: logoPulse 1.5s ease-in-out infinite;
+}
+
+.logo-icon::after {
+    content: '★'; 
+    position: absolute;
+    font-size: 20px;
+    color: #ff6b9d;
+    animation: logoRotate 4s linear infinite;
+}
+
+@keyframes logoPulse {
+    0%, 100% { transform: scale(1); opacity: 0.9; }
+    50% { transform: scale(1.2); opacity: 1; }
+}
+
+@keyframes logoRotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+nav a {
+    color: #e0e0e0;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: all 0.3s;
+    position: relative;
+    padding: 5px 0;
+}
+
+nav a:hover {
+    color: #ff6b9d;
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #ff6b9d;
+    transition: width 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.login-btn {
+    color: #fff;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 15px;
+    padding: 10px 20px;
+    transition: all 0.3s;
+}
+
+.login-btn:hover {
+    color: #ff6b9d;
+    border-color: #ff6b9d;
+}
+
+.get-started-btn {
+    background: linear-gradient(135deg, #ff6b9d, #c06c84);
+    color: #fff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.get-started-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(255, 107, 157, 0.5);
+}
+
+/* --- Hero Section & Wavy Background --- */
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 120px 60px;
+    min-height: 90vh;
+    position: relative;
+    gap: 40px;
+    flex-wrap: wrap; /* Fix clipping issue */
+}
+
+/* NEW Wavy Background Element */
+.background-wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 200vw; /* Make it wider than the screen */
+    height: 250px;
+    background: linear-gradient(90deg, rgba(255, 107, 157, 0.05), rgba(255, 215, 0, 0.05), rgba(255, 107, 157, 0.05));
+    opacity: 0.4;
+    z-index: 1;
+    animation: waveScroll 30s linear infinite;
+    clip-path: polygon(0 40%, 4% 30%, 8% 50%, 12% 60%, 16% 40%, 20% 50%, 24% 70%, 28% 50%, 32% 30%, 36% 50%, 40% 60%, 44% 40%, 48% 50%, 52% 70%, 56% 50%, 60% 30%, 64% 50%, 68% 60%, 72% 40%, 76% 50%, 80% 70%, 84% 50%, 88% 30%, 92% 50%, 96% 60%, 100% 40%, 100% 100%, 0 100%);
+    transform: rotate(5deg) translateY(50px); /* Tilt it slightly */
+}
+
+@keyframes waveScroll {
+    0% { transform: translateX(0) rotate(5deg) translateY(50px); }
+    100% { transform: translateX(-50%) rotate(5deg) translateY(50px); }
+}
+/* End Wavy Background */
+
+
+.hero-content {
+    flex: 1;
+    max-width: 500px; /* Reduced max width for better visual balance */
+    z-index: 10;
+}
+
+.hero-content h1 {
+    font-size: 56px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    font-weight: 300;
+    color: #d0d0d0;
+}
+
+.hero-content .tagline {
+    font-size: 46px;
+    font-weight: 800;
+    margin-bottom: 50px;
+    background: linear-gradient(135deg, #ff6b9d, #ffd700);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.explore-btn {
+    background: linear-gradient(135deg, #ff6b9d, #c06c84);
+    color: #fff;
+    border: none;
+    padding: 18px 40px;
+    border-radius: 35px;
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: 600;
+    transition: all 0.4s;
+    box-shadow: 0 5px 25px rgba(255, 107, 157, 0.3);
+}
+
+.explore-btn:last-child {
+    background: none;
+    border: 2px solid #ff6b9d;
+    box-shadow: none;
+    color: #ff6b9d;
+}
+
+.explore-btn:last-child:hover {
+    background: rgba(255, 107, 157, 0.1);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 107, 157, 0.3);
+}
+
+/* --- Dynamic Gift Visual (Refined) --- */
+
+.hero-visual {
+    flex: 1;
+    min-width: 350px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    perspective: 1000px;
+    z-index: 10;
+}
+
+.gift-box-container {
+    width: 250px;
+    height: 250px;
+    position: relative;
+    transform-style: preserve-3d;
+    animation: unwrap 5s infinite alternate ease-in-out;
+}
+
+/* The box base */
+.gift-wrap {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #ff6b9d; /* Pink box color */
+    border-radius: 8px; /* Slightly smaller radius for sharper look */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* The glowing light effect from inside */
+.gift-glow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 150px;
+    height: 150px;
+    background: #ffd700;
+    border-radius: 50%;
+    filter: blur(50px);
+    opacity: 0.7;
+    transform: translate(-50%, -50%);
+    animation: pulseGlow 5s infinite alternate ease-in-out;
+}
+
+/* REFINED RIBBONS */
+.gift-ribbon-v, .gift-ribbon-h {
+    position: absolute;
+    background: #c06c84; /* Ribbon color */
+    z-index: 5; /* Higher Z-index for the ribbon effect */
+}
+
+.gift-ribbon-v {
+    width: 20px; /* Slightly thinner ribbon */
+    height: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.3); /* Adds depth */
+}
+
+.gift-ribbon-h {
+    height: 20px;
+    width: 100%;
+    top: 50%;
+    transform: translateY(-50%);
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+/* REFINED BOW */
+.gift-bow {
+    position: absolute;
+    top: 40%; /* Adjusted slightly up to look more centered on the top plane */
+    left: 50%;
+    width: 0;
+    height: 0;
+    transform: translate(-50%, -50%);
+    z-index: 6;
+}
+
+/* Bow loops using pseudo elements */
+.gift-bow::before,
+.gift-bow::after {
+    content: '';
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background: #c06c84;
+    border-radius: 50% 50% 0 50%; /* Creates a loop shape */
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.4);
+    top: -15px;
+}
+
+.gift-bow::before {
+    left: 5px;
+    transform: rotate(135deg);
+}
+
+.gift-bow::after {
+    right: 5px;
+    transform: rotate(-45deg);
+}
+
+/* The center knot */
+.gift-bow {
+    width: 15px;
+    height: 15px;
+    background: #8b4789; /* Darker center knot */
+    border-radius: 50%;
+    top: 50%;
+}
+
+
+/* The animated lid pieces (unwrapping effect) */
+.gift-lid {
+    position: absolute;
+    width: 50%;
+    height: 50%;
+    background: #ff6b9d;
+    border: 2px solid #c06c84;
+    transition: transform 0.6s ease-out; /* Slightly slower and smoother transition */
+    z-index: 1;
+    opacity: 0; 
+}
+
+.gift-lid-top { top: 0; left: 25%; transform-origin: bottom; }
+.gift-lid-right { top: 25%; right: 0; transform-origin: left; }
+.gift-lid-bottom { bottom: 0; left: 25%; transform-origin: top; }
+.gift-lid-left { top: 25%; left: 0; transform-origin: right; }
+
+/* Keyframes for the dynamic gift animation */
+@keyframes unwrap {
+    0% { transform: scale(1) rotateY(0deg) rotateX(0deg); }
+    40% { transform: scale(1.05) rotateY(0deg) rotateX(0deg); }
+    50% { 
+        transform: scale(1.05) rotateY(10deg) rotateX(5deg); /* Subtle 3D movement */
+    }
+    100% {
+        transform: scale(1.05) rotateY(-10deg) rotateX(-5deg);
+    }
+}
+
+@keyframes pulseGlow {
+    0%, 100% { box-shadow: 0 0 80px rgba(255, 215, 0, 0.8); }
+    50% { box-shadow: 0 0 120px rgba(255, 107, 157, 0.9); }
+}
+
+/* Hover effect to show and animate the lid pieces */
+.gift-box-container:hover .gift-lid { opacity: 1; } 
+
+.gift-box-container:hover .gift-lid-top {
+    transform: translate(-50%, -150%) rotateX(60deg); /* Opens higher and wider */
+}
+
+.gift-box-container:hover .gift-lid-right {
+    transform: translate(150%, 0) rotateY(60deg);
+}
+
+.gift-box-container:hover .gift-lid-bottom {
+    transform: translate(-50%, 150%) rotateX(-60deg);
+}
+
+.gift-box-container:hover .gift-lid-left {
+    transform: translate(-150%, 0) rotateY(-60deg);
+}
+/* --- END Dynamic Gift Visual --- */
+
+/* --- Categories Section (Kept Aesthetic) --- */
+.categories-section {
+    padding: 80px 0;
+    background: linear-gradient(180deg, #1a0a1e 0%, #2a1a2e 100%);
+    border-top: 1px solid rgba(255, 107, 157, 0.2);
+}
+
+.category-row {
+    margin-bottom: 70px;
+}
+
+.category-header {
+    padding: 0 60px;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.category-header h2 {
+    font-size: 32px;
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.category-header h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40px;
+    height: 3px;
+    background: #ffd700; 
+    border-radius: 3px;
+}
+
+.category-scroll-container {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 0 60px 20px 60px;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 107, 157, 0.5) transparent;
+}
+
+.category-scroll-container::-webkit-scrollbar {
+    height: 8px;
+}
+
+.category-scroll-container::-webkit-scrollbar-thumb {
+    background: rgba(255, 107, 157, 0.5);
+    border-radius: 10px;
+}
+
+.category-cards {
+    display: flex;
+    gap: 25px;
+    width: max-content;
+}
+
+.category-card {
+    width: 280px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 107, 157, 0.3);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s;
+    cursor: pointer;
+    flex-shrink: 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    border-color: #ff6b9d;
+    box-shadow: 0 10px 30px rgba(255, 107, 157, 0.3);
+}
+
+.category-card-image {
+    width: 100%;
+    height: 250px;
+    background: linear-gradient(160deg, #3a2a4e, #1a0a1e);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.category-card-image::after {
+    content: '✨';
+    font-size: 80px;
+    opacity: 0.8;
+    transition: transform 0.3s;
+}
+
+.category-card-content {
+    padding: 20px;
+}
+
+.category-card-title {
+    font-size: 22px;
+    font-weight: 600;
+    color: #ffd700;
+    margin-bottom: 5px;
+}
+
+.category-card-subtitle {
+    font-size: 14px;
+    color: #b0b0b0;
+    margin-bottom: 15px;
+}
+
+.category-card-discount {
+    font-size: 16px;
+    font-weight: 700;
+    color: #ff6b9d;
+    transition: color 0.3s;
+}
+
+.category-card:hover .category-card-discount {
+    color: #ffd700;
+}
+
+/* --- Testimonial/Artist Section --- */
+.testimonial-section {
+    padding: 100px 60px;
+    text-align: center;
+    background: #1a0a1e;
+}
+
+.testimonial-section h3 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    font-style: italic;
+    color: #fff;
+    font-weight: 500;
+}
+
+.testimonial p {
+    font-size: 16px;
+    font-style: normal;
+    margin-bottom: 50px;
+    color: #ff6b9d;
+    font-weight: 600;
+}
+
+.brands {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.brand-logo {
+    padding: 15px 30px;
+    border: 1px solid rgba(255, 107, 157, 0.4);
+    border-radius: 5px;
+    font-weight: 500;
+    color: #d0d0d0;
+    transition: all 0.3s;
+}
+
+.brand-logo:hover {
+    border-color: #ffd700;
+    background: rgba(255, 215, 0, 0.1);
+    color: #ffd700;
+    transform: translateY(-3px);
+}
+
+/* --- Media Queries --- */
+@media (max-width: 992px) {
+    .hero-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 30px;
+        justify-content: center; 
+    }
+
+    .background-wave {
+        display: none; /* Hide complex wave on smaller screens */
+    }
+
+    .hero-visual {
+        height: 350px;
+        margin-top: 50px;
+    }
+
+    .gift-box-container {
+        width: 200px;
+        height: 200px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+    
+    .hero-content h1 {
+        font-size: 44px;
+    }
+
+    .hero-content .tagline {
+        font-size: 34px;
+    }
+
+    .cta-buttons {
+        justify-content: center;
+    }
+    
+    header {
+        padding: 15px 30px;
+    }
+
+    nav {
+        display: none; 
+    }
+
+    .category-header {
+        padding: 0 30px;
+    }
+
+    .category-scroll-container {
+        padding: 0 30px 20px 30px;
+    }
+}
+
+/* ====================================================== */
+/* ## STYLES FOR IMAGE CARDS (from last time) ## */
+/* ====================================================== */
+
+a.category-card {
+    text-decoration: none;
+}
+
+.category-card-image img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    z-index: 2; 
+}
+
+.category-card-image:has(img)::after {
+    display: none;
+}
+
+
+/* ====================================================== */
+/* ## NEW CSS FOR WRAPPING THE "OCCASION" ROW ## */
+/* ====================================================== */
+
+/* This targets ONLY the occasion row container */
+.category-row-wrapping .category-scroll-container {
+    overflow-x: visible; /* Turn off the horizontal scroll */
+    padding-left: 60px;  /* Keep the same padding as other rows */
+    padding-right: 60px;
+}
+
+/* This targets ONLY the cards inside the occasion row */
+.category-row-wrapping .category-cards {
+    width: auto;             /* Let the container be flexible */
+    flex-wrap: wrap;       /* THIS IS THE KEY: tells cards to wrap */
+    justify-content: center; /* Center the cards in the row */
+    
+    /* This ensures the cards don't become tiny */
+    /* We re-set the flex-basis from the occasion.html file */
+    gap: 30px; /* Use gap for spacing, same as occasion.html */
+}
+
+/* We need to redefine the card size for the wrapping row */
+.category-row-wrapping .category-card {
+   flex-basis: 300px; /* Each card will try to be 300px wide */
+   flex-grow: 1;      /* Allow cards to grow to fill space */
+   flex-shrink: 1;    /* Allow cards to shrink */
+   width: 300px;      /* Fallback for width */
+}

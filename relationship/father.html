@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gifts for Father</title>
+  
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      /* Changed background for this page to be slightly different */
+      background: #e5f2fa; 
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #d21b1b;
+      margin-bottom: 20px;
+      border: 2px solid #007bff;
+      border-radius: 10px;
+      background-color: antiquewhite;
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      padding: 10px;
+    }
+    
+    h2 {
+      margin-bottom: 20px;
+      margin-right: 10px;
+      text-align: center;
+      color: #555;
+    }
+    
+    .back-link {
+      display: block;
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 1.1rem;
+      color: #007bff;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .back-link:hover {
+      color: #0056b3;
+      text-decoration: underline;
+    }
+
+    /* grid layout */
+    #giftContainer {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .gift-card {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(14, 201, 185, 0.1);
+      overflow: hidden;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .gift-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+    }
+
+    .gift-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .gift-info {
+      padding: 15px;
+    }
+
+    .gift-info h3 {
+      margin: 10px 0 5px;
+      color: #333333;
+    }
+
+    .gift-info p {
+      margin: 5px 0 15px;
+      color: #666;
+    }
+
+    .gift-info a {
+      text-decoration: none;
+      color: #fff;
+      background: #007bff;
+      padding: 8px 14px;
+      border-radius: 6px;
+      transition: 0.2s;
+    }
+
+    .gift-info a:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>PresentZee</h1>
+  <h2>🎁 pick the best one 🎁</h2>
+  
+  <a href="relationship.html" class="back-link">← Back to All Occasions</a>
+
+  <div id="giftContainer"></div>
+  
+
+  <script>
+    fetch('gifts.json')
+      .then(res => res.json())
+      .then(allGifts => {
+      
+        // --- 1. THIS IS THE FIX ---
+        // Changed "mother" to "father"
+        const fatherGifts = allGifts.filter(gift => gift.categories && gift.categories.includes("father"));
+      
+        const container = document.getElementById('giftContainer');
+        
+        // --- 2. THIS IS THE FIX ---
+        // Changed variable to "fatherGifts"
+        fatherGifts.forEach(gift => {
+          const card = document.createElement('div');
+          card.classList.add('gift-card');
+          card.innerHTML = `
+            <img src="${gift.image}" alt="${gift.name}" onerror="this.src='https://placehold.co/300x250/ccc/999?text=Image+Missing'">
+            <div class="gift-info">
+              <h3>${gift.name}</h3>
+              <p>Price: ${gift.price}</p>
+              <a href="${gift.url}" target="_blank">View Gift →</a>
+            </div>
+          `;
+          container.appendChild(card);
+        });
+      })
+      .catch(err => console.error("Error loading gifts:", err));
+      
+  </script>
+</body>
+</html>

@@ -1,0 +1,314 @@
+[
+    {
+      "name": "Mens Wallets",
+      "price": "₹1010",
+      "url": "https://amzn.in/d/iOAnpCp",
+      "image": "images/wallet.jpg",
+      "category": ["male"]
+    },
+    {
+      "name": "Grooming kit",
+      "price": "₹999",
+      "url": "https://amzn.in/d/bzbSXqX",
+      "image": "images/groom.jpg",
+      "category":["male"]
+    },
+    {
+      "name": "T-shirt",
+      "price": "₹549",
+      "url": "https://dotbadges.com/product/its-lights-out-and-away-we-go-t-shirt/",
+      "image": "images/shirt.jpg",
+      "category": ["male"],
+      "artist":{
+        "name":"dotbadges",
+        "url":"https://www.instagram.com/dotbadges?igsh=Mnhjdml0dXp5MjQx "
+    }
+    },
+    {
+      "name": "Custom initals Brooch",
+      "price": "₹599",
+      "url": "https://ankx.in/products/custom-name-brooch-for-men",
+      "image": "images/brooch.jpg",
+      "category": ["male"],
+      "artist":{
+        "name":"ankx.in ",
+        "url":" https://www.instagram.com/ankx.in?igsh=MTA5bWl3NWVkZDF4Zg=="
+    }
+    },
+    {
+      "name": "Bluetooth Speaker ",
+      "price": "₹1499",
+      "url": "https://amzn.in/d/aMaLfio",
+      "image": "images/speaker.jpg",
+      "category": ["male"]
+    },
+    {
+      "name": "Personalized Indian Wedding Caricature",
+      "price": "₹490",
+      "url": "https://confettigifts.in/products/personalized-indian-wedding-caricature-unique-couple-gift-idea",
+      "image": "images/cature.jpg",
+      "category": ["male"],
+      "artist":{
+        "name":"confettigifts.in",
+        "url":" https://www.instagram.com/confettigifts.in?igsh=N3lyMWl6aG1vbDBo"
+    }
+    },
+    {
+      "name": " Aromatherapy Scented Candles",
+      "price": "₹698",
+      "url": "⁶https://amzn.in/d/iTu8UOx",
+      "image": "images/aroma.jpg",
+      "category": ["male"]
+    },
+    {
+      "name": "Calendar with photos ",
+      "price": "₹890",
+      "url": "https://confettigifts.in/products/customized-calendar-2025",
+      "image": "images/calendar.jpg",
+      "category": ["male"],
+      "artist":{
+        "name":"confettigifts.in",
+        "url":" https://www.instagram.com/confettigifts.in?igsh=N3lyMWl6aG1vbDBo"
+    }
+    },
+    {
+      "name": "Personalized Memory Box A Love Story in Pictures",
+      "price": "₹690",
+      "url": "https://confettigifts.in/products/glimpse-of-us",
+      "image": "image/love.jpg",
+      "category": ["male"],
+      "artist":{
+        "name":"confettigifts.in",
+        "url":" https://www.instagram.com/confettigifts.in?igsh=N3lyMWl6aG1vbDBo"
+    }
+    },
+    {
+      "name": "Flavour Of Joy",
+      "price": "₹2600",
+      "url": "https://shakkr.in/products/flavour-of-joy",
+      "image": "image/joy.jpg",
+      "category": ["male"],
+      "artist":{
+        "name":"shakkr_india",
+        "url":" https://www.instagram.com/shakkr_india?igsh=Y2dmYmJ0Z2E0ZXBt"
+    }
+    },
+    {
+      "name": "Portronics Worldtag Item Finder ",
+      "price": "₹499",
+      "url": "https://amzn.in/d/hRdJNLE",
+      "image": "image/finder.jpg",
+      "category": ["male"]
+    },
+    {
+      "name": "LED Desk Clamp Lamp Light",
+      "price": "₹1999",
+      "url": "https://amzn.in/d/fh2OE9p",
+      "image": "image/lamp.jpg",
+      "category": ["male"]
+    },
+    {
+    "name": "Couple Keychain",
+    "price":"₹299",
+    "url": "https://amzn.in/d/4VxU2bW",
+    "image":"images/chain.jpg",
+    "categories": ["male"]
+  },
+    {
+      "name": "TuneFrame Personalized Spotify Plaque",
+      "price": "₹490",
+      "url": "https://confettigifts.in/products/personalized-spotify-wall-hanging",
+      "image": "image/tune.jpg",
+      "category": ["male"],
+      "artist":{
+        "name":"confettigifts.in",
+        "url":" https://www.instagram.com/confettigifts.in?igsh=N3lyMWl6aG1vbDBo"
+    }
+    },
+    {
+      "name": "Metal Wallet Card- Personalized Photo Wallet Card",
+      "price": "₹990",
+      "url": "https://confettigifts.in/products/pesonalized-metal-wallet-card",
+      "image": "image/metal.jpg",
+      "category": ["male"],
+      "artist":{
+        "name":"confettigifts.in",
+        "url":" https://www.instagram.com/confettigifts.in?igsh=N3lyMWl6aG1vbDBo"
+    }
+    },
+    {
+      "name": "Gold Plated Personalized Engraved Name Kada",
+      "price": "₹99",
+      "url": "https://99customizedjewellery.in/products/gold-plated-personalized-engraved-name-kada",
+      "image": "image/kada.jpg",
+      "category": ["male"],
+      "artist":{
+        "name":"99customizedjewelry",
+        "url":" https://www.instagram.com/99customizedjewelry?igsh=MW02NnkxZnJwcHZwZg=="
+    }
+    },
+    {
+    "name": "Personalized Premium Leather Keychain",
+    "price":"₹349",
+    "url": "https://personalixstore.com/products/personalized-premium-leather-keychain",
+    "image":"images/leather.jpg",
+    "categories": ["male"],
+    "artist":{
+        "name":"personalixstore",
+        "url":" https://www.instagram.com/personalixstore?igsh=MXNhd3h5Z2ZrbTExeg=="
+    }
+  },
+    {
+      "name": "Square Photo necklace engraved Ankx gift",
+      "price": "₹799",
+      "url": "https://ankx.in/products/square-photo-necklace-with-name-engraved-ankx-gift",
+      "image": "image/graved.jpg",
+      "category": ["male"],
+      "artist":{
+        "name":"ankx.in ",
+        "url":" https://www.instagram.com/ankx.in?igsh=MTA5bWl3NWVkZDF4Zg=="
+    }
+    },
+    {
+      "name": "Birthday Newspaper - Personalised With Photos",
+      "price": "₹490",
+      "url": "https://confettigifts.in/products/birthday-day-newspaper-personalised-with-photos",
+      "image": "image/news.jpg",
+      "category": ["female"],
+      "artist":{
+        "name":"confettigifts.in",
+        "url":" https://www.instagram.com/confettigifts.in?igsh=N3lyMWl6aG1vbDBo"
+    }
+    },
+    {
+      "name": "Gold Infinity Pendant",
+      "price": "₹699.00",
+      "url": "https://ankx.in/products/couple-name-necklace-with-date-custom",
+      "image": "image/infinity.jpg",
+      "category": ["female"],
+      "artist":{
+        "name":"ankx.in ",
+        "url":" https://www.instagram.com/ankx.in?igsh=MTA5bWl3NWVkZDF4Zg=="
+    }
+    },
+    {
+      "name": "Sunflower & Sweet Charm Box",
+      "price": "₹1,281.00",
+      "url": "https://confettigifts.in/products/sunflower-sweet-charm-box",
+      "image": "image/sweet.jpg",
+      "category": ["female"],
+      "artist":{
+        "name":"confettigifts.in",
+        "url":" https://www.instagram.com/confettigifts.in?igsh=N3lyMWl6aG1vbDBo"
+    }
+    },
+    {
+      "name": "Personalized Souvenir & Keepsake Box",
+      "price": "₹990",
+      "url": "https://confettigifts.in/products/souvenir-box",
+      "image": "image/souvenir.jpg",
+      "category": ["female"],
+      "artist":{
+        "name":"confettigifts.in",
+        "url":" https://www.instagram.com/confettigifts.in?igsh=N3lyMWl6aG1vbDBo"
+    }
+    },
+    {
+      "name": "Facial Kit With Rice Water & Niacinamide for Glass Skin",
+      "price": "₹354",
+      "url": "https://amzn.in/d/ineOAld",
+      "image": "image/facial.jpg",
+      "category": ["female"]
+    },
+    {
+      "name": "The Bride Essentials Trunk",
+      "price": "₹4491",
+      "url": "https://confettigifts.in/products/the-bride-s-essentials-trunk",
+      "image": "image/bride.jpg",
+      "category": ["female"],
+      "artist":{
+        "name":"confettigifts.in",
+        "url":" https://www.instagram.com/confettigifts.in?igsh=N3lyMWl6aG1vbDBo"
+    }
+    },
+    {
+      "name": "Crochet Sun Flower Bookmark",
+      "price": "₹290",
+      "url": "https://confettigifts.in/products/crochet-sun-flower-bookmark",
+      "image": "image/mark.jpg",
+      "category": ["female"],
+      "artist":{
+        "name":"confettigifts.in",
+        "url":" https://www.instagram.com/confettigifts.in?igsh=N3lyMWl6aG1vbDBo"
+    }
+    },
+    {
+      "name": "Smartwatch with Diamond Cut dial, Glossy Metallic Finish, AMOLED Display, Mesh Metal and Leather Strap",
+      "price": "₹2999",
+      "url": "https://amzn.in/d/4QuK1iO",
+      "image": "image/noise.jpg",
+      "category": ["female"]
+    },
+    {
+      "name": "BuzzBuddy: Personalized Standee",
+      "price": "490",
+      "url": "https://confettigifts.in/products/personalized-bee-standee",
+      "image": "image/buzz.jpg",
+      "category": ["female"],
+      "artist":{
+        "name":"confettigifts.in",
+        "url":" https://www.instagram.com/confettigifts.in?igsh=N3lyMWl6aG1vbDBo"
+    }
+    },
+    {
+      "name": " Women's Kanjivaram Pure Soft Silk Handloom Saree Pure Golden Zari With Blouse Piece",
+      "price": "₹1499",
+      "url": "https://amzn.in/d/0iQ0QOi",
+      "image": "image/saree.jpg",
+      "category": ["female"]
+    },
+    {
+      "name": "Personalized Photo Eye Necklace – Silver",
+      "price": "₹99",
+      "url": "https://99customizedjewellery.in/products/personalized-photo-eye-necklace-silver",
+      "image": "image/eye.jpg",
+      "category": ["female"],
+       "artist":{
+        "name":"99customizedjewelry",
+        "url":" https://www.instagram.com/99customizedjewelry?igsh=MW02NnkxZnJwcHZwZg=="
+    }
+    },
+    {
+    "name": "The Gleam Keeper - Personalized Jewelry Organizer",
+    "price":"₹ 1,090.00",
+    "url": "https://confettigifts.in/products/sparkle-on",
+    "image":"images/keeper.jpg",
+    "categories": ["female"],
+    "artist":{
+        "name":"confettigifts.in",
+        "url":" https://www.instagram.com/confettigifts.in?igsh=N3lyMWl6aG1vbDBo"
+    }
+  },
+{
+    "name": "Memory Lane Photo Blocks",
+    "price":"₹890.00",
+    "url": "https://confettigifts.in/products/milestone-photo-block",
+    "image":"images/lane.jpg",
+    "categories": ["female"],
+    "artist":{
+        "name":"confettigifts.in",
+        "url":" https://www.instagram.com/confettigifts.in?igsh=N3lyMWl6aG1vbDBo"
+    }
+  },
+    {
+      "name": "Big Collage Frame 30 Memories",
+      "price": "₹699",
+      "url": "https://mosambimedia.com/products/big-collage-frame-30-memories",
+      "image": "image/collage.jpg",
+      "category": ["female"],
+      "artist":{
+        "name":"mosambi.in",
+        "url":"https://www.instagram.com/mosambi.in?igsh=ZjZlZHloZnVsejNi "
+    }
+    }
+]

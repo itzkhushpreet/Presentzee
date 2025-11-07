@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>
+    Gender
+  </title>
+  <style>
+    
+    body {
+      margin: 0;
+    }
+  
+    h1 {
+      background-color: rgb(254, 255, 189);
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+      font-style: italic;
+      /* Fixed: 'font: weight 100' should be 'font-weight: normal' or 'font-weight: 300' etc. */
+      /* '100' is very thin, so I'll use 'normal'. Increased size. */
+      font-weight: normal;
+      font-size: 28px;
+      padding: 10px 20px;
+      margin: 0;
+      text-align: center;
+    }
+
+    div.background {
+      background-color: rgb(255, 237, 237);
+      /* Added padding to give some space */
+      padding-bottom: 50px;
+      min-height: 100vh;
+    }
+
+    h2.quote {
+      background: #fff8f0;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      padding: 20px 30px;
+      max-width: 600px;
+      margin: 30px auto; /* Reduced top margin */
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      color: #e843b6;
+      text-align: center;
+    }
+
+    /* This is the main flex container that holds the cards */
+    div.container {
+      display: flex;
+      /* Allows items to wrap to the next line */
+      flex-wrap: wrap;
+      /* Distributes space nicely */
+      justify-content: center;
+      gap: 30px; /* Adds space between the cards */
+      padding: 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    /* This is the new, reusable style for EACH card */
+    .occasion-card {
+      background: #ffffff;
+      border-radius: 15px;
+      box-shadow: 0 6px 12px rgba(121, 35, 95, 0.15);
+      
+      /* This is key for layout: */
+      flex-basis: 300px; /* Each card will try to be 300px wide */
+      flex-grow: 0;      /* Cards can grow if there's extra space */
+      flex-shrink: 1;    /* Cards can shrink if needed */
+      
+      text-align: center;
+      text-decoration: none; /* Removes underline from the link */
+      color: #333;
+      overflow: hidden; /* Keeps the image corners rounded */
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    
+    .occasion-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(121, 35, 95, 0.2);
+    }
+
+    .occasion-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover; /* Ensures the image covers the area */
+    }
+    
+    .occasion-card h3 {
+        font-size: 24px;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        color: #79235f;
+        margin-top: 15px;
+        margin-bottom: 5px;
+    }
+
+    .occasion-card p {
+      font-family: Arial, sans-serif;
+      font-size: 15px;
+      padding: 0 15px 20px 15px; /* Add padding to the text */
+      margin: 0;
+    }
+    
+
+  </style>
+</head>
+<body>
+  <div class="background">
+    <div>
+      <h1>PresentZee</h1>
+    </div>
+    <div>
+      <h2 class="quote">The best kind of gift is one that reminds you how much you’re valued.</h2>
+    </div>
+
+    <!-- This container will now hold all four cards -->
+    <div class="container">
+
+      <!-- Card 1: Birthday -->
+      <!-- I made the whole card a link -->
+      <a href="male.html" class="occasion-card">
+        <img src="images/male.jpg" alt="Birthday gifts">
+        <h3>Male</h3>
+        <p>they deserve more than cake</p>
+      </a>
+      
+      <!-- Card 2: Anniversary -->
+      <a href="female.html" class="occasion-card">
+        <!-- Replace this with your image path -->
+        <img src="images/female.jpg" alt="Anniversary gifts">
+        <h3>Female</h3>
+        <p>Celebrating another year of moments</p>
+      </a>
+      
+      
+      
+    </div>
+  </div>
+
+</body>
+</html>
