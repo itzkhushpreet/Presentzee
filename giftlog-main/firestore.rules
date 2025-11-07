@@ -1,0 +1,57 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    function isOwner(uid) {
+      return isAuthenticated() && request.auth.uid == uid;
+    }
+    
+    function isAdmin() {
+      return isAuthenticated() && 
+             get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'Admin';
+    }
+    
+    function isArtist() {
+      return isAuthenticated() && 
+             get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'Artist';
+    }
+    
+    // Users collection
+    match /users/{userId} {
+      allow read: if isAuthenticated();
+      allow create: if isOwner(userId);
+      allow update: if isOwner(userId) || isAdmin();
+      allow delete: if isAdmin();
+    }
+    
+    // Gifts collection
+    match /gifts/{giftId} {
+      allow read: if resource.data.approved == true || isAdmin() || isOwner(resource.data.artist_uid);
+      allow create: if isAuthenticated() && (isArtist() || isAdmin());
+      allow update: if isOwner(resource.data.artist_uid) || isAdmin();
+      allow delete: if isAdmin();
+    }
+    
+    // Analytics collection
+    match /analytics/{analyticsId} {
+      allow read: if isAdmin() || isOwner(resource.data.artist_uid);
+      allow write: if isAuthenticated();
+    }
+    
+    // Wishlists collection
+    match /wishlists/{userId} {
+      allow read, write: if isOwner(userId);
+    }
+    
+    // Follows collection
+    match /follows/{followId} {
+      allow read: if isAuthenticated();
+      allow create, delete: if isAuthenticated();
+    }
+  }
+}
